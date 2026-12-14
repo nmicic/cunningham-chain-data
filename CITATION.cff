@@ -10,6 +10,8 @@ authors:
     country: BE
     orcid: "https://orcid.org/0009-0005-6816-8621"
 version: "2026-03-19-archive.1"
+doi: "10.5281/zenodo.25172957"
+date-released: "2026-12-14"
 license: Apache-2.0
 abstract: >-
   The 19 March 2026 snapshot contains 1,551,489 distinct roots of first-kind

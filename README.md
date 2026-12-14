@@ -1,5 +1,7 @@
 # First-kind Cunningham chain roots, CC10–CC18
 
+[Dataset DOI (v2026-03-19-archive.1)](https://doi.org/10.5281/zenodo.25172957) · [Software DOI (v1.0.0)](https://doi.org/10.5281/zenodo.25173020)
+
 The **19 March 2026 snapshot** contains **1,551,489 distinct starting primes** from my search for first-kind Cunningham chains. Two start chains of length 18. For a first-kind chain the term after a prime `p` is `2p + 1`. The length counts the starting prime. Some rows start inside longer chains. [What one row counts](SNAPSHOTS.md#what-does-one-row-count)
 
 Archive `v2026-03-19-archive.1` includes the full compressed CSV in the source tree. It preserves the exact bytes of the 19 March release asset. This packaging update adds no search results. [Download the CSV.gz](https://github.com/nmicic/cunningham-chain-data/releases/download/v2026-03-19-snapshot/cc10plus_roots_snapshot_2026-03-19.csv.gz) · [Archived copy](data/cc10plus_roots_snapshot_2026-03-19.csv.gz) · [Verify the snapshot](#verify-the-snapshot) · [Cite this dataset](citation.md)
