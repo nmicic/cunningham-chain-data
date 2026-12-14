@@ -3,6 +3,20 @@
   "raw_source_filename": "first_kind_20260319_212214.csv",
   "canonical_raw_asset_name": null,
   "canonical_csv_asset_name": "cc10plus_roots_snapshot_2026-03-19.csv.gz",
+  "archive": {
+    "version": "2026-03-19-archive.1",
+    "path": "data/cc10plus_roots_snapshot_2026-03-19.csv.gz",
+    "compressed_bytes": 19218777,
+    "uncompressed_bytes": 54916745,
+    "sha256": "eb52d19ed39acb1c3eb0e10e9918cd5cf2cdc518184a9d73ea3169d5d5c18a44",
+    "source_tag": "v2026-03-19-snapshot",
+    "source_commit": "0f0f697f44844628f0c66b23fb86e2ef85f5535e",
+    "source_asset": "https://github.com/nmicic/cunningham-chain-data/releases/download/v2026-03-19-snapshot/cc10plus_roots_snapshot_2026-03-19.csv.gz"
+  },
+  "cc18_roots_hex": [
+    "0x57C4647809417BF1819285",
+    "0xB149165114F43BF4F72249"
+  ],
   "total_roots": 1551489,
   "counts_by_cc": {
     "CC10": 1262271,
@@ -15,7 +29,7 @@
     "CC17": 7,
     "CC18": 2
   },
-  "format_raw": "CC<level> 0x<hex_root> <decimal_digits>",
+  "format_raw": "CC<level> 0x<hex_root> <reported_digits>",
   "format_csv": "cc,root_hex,digits,bits",
   "bit_ranges_summary": {
     "min_bits": 64,
@@ -27,5 +41,5 @@
     19
   ],
   "grid_modulus": 40755,
-  "notes": "Aggregate March 19, 2026 snapshot of first-kind Cunningham chain roots (CC10+) from the 2026 campaign. This is a cumulative release, not a delta. The published asset is a normalized CSV and includes the two first-kind CC18 roots found after the first release."
+  "notes": "The archive includes a byte-for-byte copy of the 19 March 2026 aggregate release asset. Counts and field checks apply to that CSV. The March snapshots overlap. See SNAPSHOTS.md for the differences. The historical examples in sample/ retain the digit counts reported in the earlier raw data."
 }

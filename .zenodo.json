@@ -1,0 +1,18 @@
+{
+  "upload_type": "dataset",
+  "title": "First-kind Cunningham chain roots, CC10–CC18 (19 March 2026)",
+  "creators": [
+    {
+      "name": "Mićić, Nenad",
+      "orcid": "0009-0005-6816-8621"
+    }
+  ],
+  "description": "The 19 March 2026 snapshot contains 1,551,489 distinct roots of first-kind Cunningham chains of lengths 10 through 18, including two chains of length 18. The roots range from 64 to 153 bits. Each CSV row gives the chain length, hexadecimal root, decimal digit count and bit length. This archive preserves the original compressed CSV from the 19 March GitHub release byte for byte and includes its checksum, schema and a Python verifier.",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Cunningham chains",
+    "prime numbers",
+    "computational number theory"
+  ]
+}

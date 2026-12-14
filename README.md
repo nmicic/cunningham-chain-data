@@ -1,38 +1,42 @@
-# Cunningham Chain Dataset
+# First-kind Cunningham chain roots, CC10–CC18
 
-First-kind Cunningham chain roots (CC10 through CC18) from the 2026 search campaign.
+The **19 March 2026 snapshot** contains **1,551,489 distinct starting primes** from my search for first-kind Cunningham chains. Two start chains of length 18. For a first-kind chain the term after a prime `p` is `2p + 1`. The length counts the starting prime. Some rows start inside longer chains. [What one row counts](SNAPSHOTS.md#what-does-one-row-count)
 
-## What this repo contains
+Archive `v2026-03-19-archive.1` includes the full compressed CSV in the source tree. It preserves the exact bytes of the 19 March release asset. This packaging update adds no search results. [Download the CSV.gz](https://github.com/nmicic/cunningham-chain-data/releases/download/v2026-03-19-snapshot/cc10plus_roots_snapshot_2026-03-19.csv.gz) · [Archived copy](data/cc10plus_roots_snapshot_2026-03-19.csv.gz) · [Verify the snapshot](#verify-the-snapshot) · [Cite this dataset](citation.md)
 
-| Path | Description |
-|------|-------------|
-| `sample/cc10plus_roots_sample_1000.txt` | First 1000 roots (raw text format) |
-| `sample/cc10plus_roots_sample_1000.csv` | Same 1000 roots (normalized CSV) |
-| `scripts/make_snapshot_csv.py` | Converts raw text to normalized CSV |
-| `manifest/dataset_manifest.json` | Snapshot metadata and counts |
-| `schema/README.md` | Format documentation for both raw and CSV |
+**Nenad Mićić, Belgium** · [ORCID](https://orcid.org/0009-0005-6816-8621) · [LinkedIn](https://be.linkedin.com/in/nenadmicic) · [Search software](https://github.com/nmicic/cunningham-chain-search)
 
-## Getting the data
+## The two CC18 chains
 
-- `git clone` gives you schema, manifest, samples, and scripts.
-- Full snapshots are on the [GitHub release page](https://github.com/nmicic/cunningham-chain-data/releases).
-- Latest aggregate snapshot: [v2026-03-19-snapshot](https://github.com/nmicic/cunningham-chain-data/releases/tag/v2026-03-19-snapshot).
-- Earlier March 12 snapshot remains available separately, including the raw text asset.
+| Discovery | Starting prime in decimal | Starting prime in hexadecimal |
+|---|---:|---|
+| 14 March 2026 | `106103983461039119546815109` | `0x57C4647809417BF1819285` |
+| 16 March 2026 | `214325014495971624590189129` | `0xB149165114F43BF4F72249` |
 
-## Full dataset
+On 14 December 2026 the public tables listed the 16 March root as the largest starting prime for a first-kind chain of length 18. The history credits Nenad Mićić with both March discoveries and John Armitage with an earlier first-kind CC18 in 2021. Longer chains exist. [Record table](https://www.pzktupel.de/CC/cc.php) · [CC18 history](https://www.pzktupel.de/CC/HCC18.php)
 
-The current aggregate snapshot is available as a [GitHub Release asset](https://github.com/nmicic/cunningham-chain-data/releases/tag/v2026-03-19-snapshot) (not tracked in git):
+## Verify the snapshot
 
-| Asset | Download | Uncompressed | Format |
-|-------|----------|--------------|--------|
-| `cc10plus_roots_snapshot_2026-03-19.csv.gz` | 19 MB | 55 MB | `cc,root_hex,digits,bits` |
+Run this command from the dataset repository with Python 3.8 or later. It uses only the standard library.
 
-This March 19 release is cumulative, not a delta. It is published as a normalized CSV and includes the two first-kind CC18 roots found after the first release.
+```sh
+python3 scripts/verify_snapshot.py
+```
 
-## Snapshot summary
+The verifier checks the gzip's SHA-256, both file sizes, the CSV header, every root's decimal digit count and bit length, duplicate roots, counts by chain length and both CC18 roots. To check a separate download, pass its path as the first argument. [Manifest](manifest/dataset_manifest.json) · [SHA-256](data/SHA256SUMS) · [CSV schema](schema/README.md)
 
-| CC level | Count |
-|----------|------:|
+All 1,551,489 recorded lengths passed a [separate GMP probable-prime check](SNAPSHOTS.md#check-the-lengths-in-the-19-march-file). The verifier in the search repository uses PARI/GP's `isprime` to prove primality for all 36 terms in the two CC18 chains and check that each predecessor and next term is composite. With both repositories side by side and `gp` on your path, run this from the dataset repository. [Search software and verification instructions](https://github.com/nmicic/cunningham-chain-search)
+
+```sh
+python3 ../cunningham-chain-search/tools/verify_cc18.py data/cc10plus_roots_snapshot_2026-03-19.csv.gz
+```
+
+## Contents of the 19 March CSV
+
+Each row gives a chain length, a hexadecimal starting prime, its decimal digit count and its bit length. The file occupies 19,218,777 bytes compressed and 54,916,745 bytes uncompressed. Roots range from 64 to 153 bits, with 1,290,848 in the 87–90 bit band.
+
+| Chain length | Distinct roots |
+|---|---:|
 | CC10 | 1,262,271 |
 | CC11 | 225,422 |
 | CC12 | 52,296 |
@@ -44,23 +48,26 @@ This March 19 release is cumulative, not a delta. It is published as a normalize
 | CC18 | 2 |
 | **Total** | **1,551,489** |
 
-Bit range: 64-153. Primary search band: 87-90 bits.
+## Earlier data and overlap
 
-The earlier March 12 release remains on the releases page for anyone who wants the original raw text snapshot.
+The search repository contains the original 11 March analysis. The data repository preserves two separately downloadable snapshots. The 12 March release also includes the earlier raw text file. [11 March baseline](https://github.com/nmicic/cunningham-chain-search/tree/0a24e8b60b82cba7806e91d7423144b867db44a6/data) · [12 March snapshot](https://github.com/nmicic/cunningham-chain-data/releases/tag/v2026-03-12-snapshot) · [19 March snapshot](https://github.com/nmicic/cunningham-chain-data/releases/tag/v2026-03-19-snapshot)
 
-## Generating the CSV
+The 19 March aggregate overlaps the earlier CSV. When comparing the two, match rows by the integer value of `root_hex`. Adding the row counts would count shared roots twice.
 
-The latest release is already published as normalized CSV. `scripts/make_snapshot_csv.py` remains here for converting the earlier raw text format or future raw snapshots.
+| Distinct roots | Count |
+|---|---:|
+| In both snapshots, with the same chain length | 925,220 |
+| Only in the 12 March CSV | 4,353 |
+| Only in the 19 March CSV | 626,269 |
 
-## Related
+Of the 4,353 roots unique to the earlier CSV, 4,314 follow the second-kind rule `2p − 1` for the recorded length. The other 39 start first-kind chains below 64 bits. To reproduce the overlap counts, download the 12 March CSV gzip and pass its path to the comparison script. [Snapshot comparison and chain checks](SNAPSHOTS.md)
 
-- Main code repo: [cunningham-chain-search](https://github.com/nmicic/cunningham-chain-search) - search engine, analysis scripts, visualizations
-- [Cunningham chain tables (pzktupel.de)](https://www.pzktupel.de/CC/cc.php)
+```sh
+python3 scripts/compare_snapshots.py /path/to/cc10plus_roots_snapshot_2026-03-12.csv.gz
+```
 
-## Author
+The 12 March CSV contains 929,574 rows and 929,573 distinct roots. Its reported digit count is too small on every row. The [historical samples](sample/) preserve that field, and the [raw text converter](scripts/make_snapshot_csv.py) copies it as supplied. For historical rows, compute the decimal length with `len(str(int(root_hex, 16)))`. The 19 March CSV passes this check on every row.
 
-Nenad Micic, Belgium - [LinkedIn](https://be.linkedin.com/in/nenadmicic)
+## Citation and license
 
-## License
-
-See [LICENSE](LICENSE).
+Cite dataset version `2026-03-19-archive.1` for the full 19 March CSV. Cite the search software separately when using its algorithms or analysis. [Citation and BibTeX](citation.md) · [Machine-readable metadata](CITATION.cff) · [Apache License 2.0](LICENSE)
