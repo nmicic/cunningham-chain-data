@@ -1,6 +1,6 @@
 # Cunningham chains of primes
 
-[Campaign report (PDF)](statistics/Cunningham-chains-2026-12.pdf) · [December data](data/2026-12/) · [Campaign explorer](visualizations/december-2026/index.html) · [Figures and statistics](statistics/README.md) · [March snapshot](MARCH.md) · [Release notes](RELEASES.md) · [Citation](citation.md)
+[Campaign report (PDF)](https://nmicic.github.io/cunningham-chain-data/statistics/Cunningham-chains-2026-12.pdf) · [December data](data/2026-12/) · [Campaign explorer](https://nmicic.github.io/cunningham-chain-data/visualizations/december-2026/) · [Figures and statistics](statistics/README.md) · [March snapshot](MARCH.md) · [Release notes](RELEASES.md) · [Citation](citation.md)
 
 **Nenad Mićić** · [ORCID](https://orcid.org/0009-0005-6816-8621) · [Search software](https://github.com/nmicic/cunningham-chain-search)
 

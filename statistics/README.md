@@ -1,6 +1,6 @@
 # CC10+ statistics
 
-[Dataset](../README.md) · [Campaign report (PDF)](Cunningham-chains-2026-12.pdf) · [Verification](../README.md#verify-locally) · [Data behind the figures (CSV)](cc10-statistics.csv) · [Counting rules and sources](#counting-rules-and-sources)
+[Dataset](../README.md) · [Campaign report (PDF)](https://nmicic.github.io/cunningham-chain-data/statistics/Cunningham-chains-2026-12.pdf) · [Verification](../README.md#verify-locally) · [Data behind the figures (CSV)](cc10-statistics.csv) · [Counting rules and sources](#counting-rules-and-sources)
 
 The first seven figures describe the December 2026 campaign. The final figure treats the first-kind snapshot of 19 March separately. Each figure links the observed counts to a decision in the search. The lattice comparison fixes the largest lattice prime at 19 for illustration.
 
