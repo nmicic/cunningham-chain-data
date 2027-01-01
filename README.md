@@ -1,5 +1,7 @@
 # Cunningham chains of primes
 
+**Zenodo** · v2026-12-30-archive.1 · [DOI 10.5281/zenodo.25879208](https://doi.org/10.5281/zenodo.25879208) · [All versions](https://doi.org/10.5281/zenodo.25172956)
+
 [Campaign report (PDF)](https://nmicic.github.io/cunningham-chain-data/statistics/Cunningham-chains-2026-12.pdf) · [December data](data/2026-12/) · [Campaign explorer](https://nmicic.github.io/cunningham-chain-data/visualizations/december-2026/) · [Figures and statistics](statistics/README.md) · [March snapshot](MARCH.md) · [Release notes](RELEASES.md) · [Citation](citation.md)
 
 **Nenad Mićić** · [ORCID](https://orcid.org/0009-0005-6816-8621) · [Search software](https://github.com/nmicic/cunningham-chain-search)
