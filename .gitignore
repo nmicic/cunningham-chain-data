@@ -1,2 +1,5 @@
 .release_assets/
 .DS_Store
+
+__pycache__/
+*.py[cod]

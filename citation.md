@@ -1,5 +1,23 @@
 # How to cite this dataset
 
+## December 2026
+
+Mićić, Nenad. *Cunningham chains of primes, March and December 2026*. Dataset version `2026-12-30-archive.1`. [Source repository](https://github.com/nmicic/cunningham-chain-data) · [Manifest](manifest/december-2026.json) · [Citation metadata](CITATION.cff)
+
+Use the snapshot date, kind, exact length and starting prime to identify an individual chain. For reproducible counts, specify the files and commit used. The version DOI below refers to March alone.
+
+```bibtex
+@misc{micic2026cunninghamchains,
+  author = {Mićić, Nenad},
+  title = {Cunningham chains of primes, March and December 2026},
+  version = {2026-12-30-archive.1},
+  howpublished = {Dataset},
+  url = {https://github.com/nmicic/cunningham-chain-data}
+}
+```
+
+## March 2026
+
 Mićić, Nenad (2026). *First-kind Cunningham chain roots, CC10–CC18 (19 March 2026)* (version 2026-03-19-archive.1). Dataset. [DOI 10.5281/zenodo.25172957](https://doi.org/10.5281/zenodo.25172957) · <https://github.com/nmicic/cunningham-chain-data>
 
 Use the version DOI above for results based on the 19 March snapshot. Use the [all-versions DOI 10.5281/zenodo.25172956](https://doi.org/10.5281/zenodo.25172956) for the dataset as a whole.

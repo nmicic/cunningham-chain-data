@@ -1,25 +1,23 @@
 cff-version: 1.2.0
-message: "Please cite this dataset version for the 19 March 2026 snapshot and include https://github.com/nmicic/cunningham-chain-data."
+message: "Cite this edition for the December data. See citation.md for the March archive."
 type: dataset
-title: "First-kind Cunningham chain roots, CC10–CC18 (19 March 2026)"
+title: "Cunningham chains of primes, March and December 2026"
 repository-code: "https://github.com/nmicic/cunningham-chain-data"
-url: "https://github.com/nmicic/cunningham-chain-data/tree/v2026-03-19-archive.1"
 authors:
   - family-names: "Mićić"
     given-names: "Nenad"
     country: BE
     orcid: "https://orcid.org/0009-0005-6816-8621"
-version: "2026-03-19-archive.1"
-doi: "10.5281/zenodo.25172957"
-date-released: "2026-12-14"
 license: Apache-2.0
+version: "2026-12-30-archive.1"
+url: "https://github.com/nmicic/cunningham-chain-data"
 abstract: >-
-  The 19 March 2026 snapshot contains 1,551,489 distinct roots of first-kind
-  Cunningham chains of lengths 10 through 18, including two chains of length 18.
-  The roots range from 64 to 153 bits. Each CSV row gives the chain length,
-  hexadecimal root, decimal digit count and bit length. This archive preserves
-  the original compressed CSV from the 19 March GitHub release byte for byte
-  and includes its checksum, schema and a Python verifier.
+  The December campaign records 33,292,915 distinct maximal Cunningham chains
+  of both kinds from CC10 through CC20. Terms of CC10 and CC11 have
+  probable-prime checks, and CC12 through CC20 have primality proofs.
+  The separate March snapshot preserves 1,551,489 first-kind starts,
+  including some inside longer chains. The archive includes checksums,
+  verifiers, statistics and an offline campaign explorer.
 keywords:
   - Cunningham chains
   - prime numbers

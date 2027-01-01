@@ -1,5 +1,11 @@
 # Which snapshot should I use?
 
+Use the [December 2026 data](data/2026-12/) for maximal chains of both kinds from CC10 to CC20. Each pair of kind and starting prime occurs once. The first-kind results exclude chains containing a listed March start. Keep the two counting rules separate. The [December schema](schema/README.md#december-2026-csvs) uses decimal starts and a UTC date.
+
+The [19 March data](MARCH.md) contain 1,551,489 distinct starts. Grouping by last prime gives 1,549,371 families. Exactly 2,118 rows begin inside longer listed chains. Within the first kind a start p of length L ends at (p + 1) × 2<sup>L−1</sup> − 1. This expression stays constant if we move forward one term and reduce the length by one. [Statistics and counting rules](statistics/README.md)
+
+## March editions
+
 Use the **[19 March 2026 CSV](data/cc10plus_roots_snapshot_2026-03-19.csv.gz)** for first-kind Cunningham chains, including the two CC18s. The file is byte-for-byte identical to the [19 March GitHub release asset](https://github.com/nmicic/cunningham-chain-data/releases/tag/v2026-03-19-snapshot). The [12 March release](https://github.com/nmicic/cunningham-chain-data/releases/tag/v2026-03-12-snapshot) preserves the earlier campaign data used for the historical analyses.
 
 ## What changed between the two files?
@@ -51,4 +57,4 @@ gzip -dc data/cc10plus_roots_snapshot_2026-03-19.csv.gz | ./verify_lengths
 
 With Homebrew on macOS, use `cc -O3 -I"$(brew --prefix gmp)/include" scripts/verify_lengths.c -L"$(brew --prefix gmp)/lib" -lgmp -o verify_lengths` for the build.
 
-All 1,551,489 rows passed with GMP 6.3.0. Across the rows, 15,881,871 terms passed `mpz_probab_prime_p(p, 25)` and the term immediately following each recorded chain was composite. Shared terms count once per row. This is a probable-prime check. For the two CC18s, the [separate PARI/GP verification](README.md#verify-the-snapshot) proves all 36 terms prime and checks the four composite boundaries.
+All 1,551,489 rows passed with GMP 6.3.0. Across the rows, 15,881,871 terms passed `mpz_probab_prime_p(p, 25)` and the term immediately following each recorded chain was composite. Shared terms count once per row. This is a probable-prime check. For the two CC18s, the [separate PARI/GP verification](MARCH.md#verify-the-snapshot) proves all 36 terms prime and checks the four composite boundaries.
